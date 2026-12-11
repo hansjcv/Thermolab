@@ -1,7 +1,7 @@
 clear,clf,addpath ../ ../Solutions ../Utilities ../EOS
 solmod = 'Metapelite';
-T     = linspace(450,700,20) + 273.15;
-P        = linspace(0.05,1.4,21)*1e9;
+T     = linspace(450,700,40) + 273.15;
+P        = linspace(0.05,1.4,41)*1e9;
 Cname_oxy = {'SiO2','Al2O3','CaO','MgO','FeO','K2O','Na2O','TiO2','H2O'};
 Cmol_oxy   = [74.363  9.496 0.297 3.862 7.565 3.045 0.605 0.662 50];nO         = 0.106;    
 [Nsys,Cname] = Oxidemol2Elementalmol(Cname_oxy,Cmol_oxy); Nsys(strcmp(Cname,'O')) = Nsys(strcmp(Cname,'O')) + nO;Nsys = Nsys/sum(Nsys);   
